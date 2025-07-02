@@ -1,6 +1,5 @@
 
-![Title6](https://github.com/user-attachments/assets/5b9eeb82-5c20-4d77-bf66-926717b777b1)
-
+![Title6](https://github.com/user-attachments/assets/7034594c-aec1-4eaa-afc6-be2fa9d7a8ec)
 
 ## What is it?
 New work table oriented to archaeology, works with the new mod items and seeks to have a mechanic similar to the existing work tables in vanilla.
