@@ -1,5 +1,5 @@
 
-![Title4](https://github.com/user-attachments/assets/f11a9ef7-0932-4037-b6e1-d6aa7a634124)
+![Wiki4](https://github.com/user-attachments/assets/e6ec3782-1b40-4c8e-ab23-4efb63a6f611)
 ![Items5](https://github.com/user-attachments/assets/82d25922-96ad-4e29-bd40-ca46b2056a78)
 
 Ancient old objects deteriorated by time. New items that will be found brushing on gravel and suspicious sand. They are worn objects that offer a little more dynamism to your explorations through archaeological sites.
@@ -23,7 +23,7 @@ There are 9 Remains:
 ### Found in warm and cold ocean ruins:
 * Weathered trident: 1 Trident with 20 uses left
 
-![Title1](https://github.com/user-attachments/assets/abf73360-7eb4-4830-bd3f-77c33ede85fd)
+![Wiki1](https://github.com/user-attachments/assets/100dedd1-5ae9-4e4c-bb32-3f9e259b2474)
 ![Items2](https://github.com/user-attachments/assets/dac2d304-e8b3-40ae-84ed-3e3491d5897b)
 
 Statues are new decorative blocks that can be created with 8 Mud Bricks and Statue Fragments, items which are frequently found in suspicious sand and gravel (only not found in ocean and underground ruins).
