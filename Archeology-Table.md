@@ -4,7 +4,7 @@
 ## What is it?
 New work table oriented to archaeology, works with the new mod items and seeks to have a mechanic similar to the existing work tables in vanilla.
 
-![20](https://github.com/user-attachments/assets/8d46bbeb-0f55-471a-8cb7-52b222678378)
+![20](https://github.com/user-attachments/assets/4470f6a0-adbf-4e05-bdf2-87922a9d02a3)
 
 ## What it is used for?
 The table works with two slots to insert items, with which depending on the combination you can get other items. You can duplicate Pottery shards, Petroglyphs and Dark pieces with their respective Templates, the Pottery template, Stone template and Deepslate template
