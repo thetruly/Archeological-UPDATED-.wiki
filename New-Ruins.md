@@ -1,5 +1,5 @@
 
-![Title5](https://github.com/user-attachments/assets/c421095e-8c37-4bfe-b28a-e3b97d723c5d)
+![Title5](https://github.com/user-attachments/assets/f1bbb0ae-dc4a-4ee0-9db6-56beee1d8be1)
 
 There are new ruins throughout the world, which add more content to the past and lore of the game. Most with small, medium or large variations, each appearing more frequently than the other. These are:
 
