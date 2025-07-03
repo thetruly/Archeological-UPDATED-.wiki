@@ -1,5 +1,5 @@
 
-![Wiki4](https://github.com/user-attachments/assets/8c8202a6-0387-42fd-b60c-497cc61f5586)
+![Title4](https://github.com/user-attachments/assets/902fe7ba-bfba-4a82-bf3f-5a589a7ddb47)
 ![Items5](https://github.com/user-attachments/assets/82d25922-96ad-4e29-bd40-ca46b2056a78)
 
 Ancient old objects deteriorated by time. New items that will be found brushing on gravel and suspicious sand. They are worn objects that offer a little more dynamism to your explorations through archaeological sites.
@@ -23,12 +23,12 @@ There are 9 Remains:
 ### Found in warm and cold ocean ruins:
 * Weathered trident: 1 Trident with 20 uses left
 
-![Wiki1](https://github.com/user-attachments/assets/e3a58a21-369e-436d-a1a9-67b8b67130a4)
+![Title1](https://github.com/user-attachments/assets/638cfc89-a67d-4b17-b542-15ed4bfff529)
 ![Items2](https://github.com/user-attachments/assets/dac2d304-e8b3-40ae-84ed-3e3491d5897b)
 
 Statues are new decorative blocks that can be created with 8 Mud Bricks and Statue Fragments, items which are frequently found in suspicious sand and gravel (only not found in ocean and underground ruins).
 
-![18](https://github.com/user-attachments/assets/6c544576-a4bb-4f74-a897-b07d5c0ea5a9)
+![18](https://github.com/user-attachments/assets/a8e595c1-64eb-408a-a147-9389a3b88d5d)
 
 ### Each statue has a different face, it's just to decorate for now. For now there are 5 Statues:
 * Brute statue
@@ -37,12 +37,12 @@ Statues are new decorative blocks that can be created with 8 Mud Bricks and Stat
 * Healthy statue
 * Tough statue
 
-![Wiki3](https://github.com/user-attachments/assets/d6aec943-b637-4001-a4a1-b0dd49dd40b0)
+![Title3](https://github.com/user-attachments/assets/3c8018d4-19b4-474d-aea5-2673f932888e)
 ![Items4](https://github.com/user-attachments/assets/5fd1b4d5-d88c-4a77-9089-f3b97dee1e00)
 
 In the new underground ruins, you can find the Petroglyphs, ancient paintings from the past painted by primitive civilizations, which when put together with stone, form Petroglyphs stone blocks with different designs.
 
-![17](https://github.com/user-attachments/assets/ea4a91ab-50ca-4d4a-bb97-607383a1711f)
+![17](https://github.com/user-attachments/assets/f9dde230-b659-4edc-8b83-1e1a334247bc)
 
 ### There are 12 Petroglyphs:
 * Arrow Petroglyph
@@ -58,14 +58,14 @@ In the new underground ruins, you can find the Petroglyphs, ancient paintings fr
 * Portal Petroglyph
 * Eye Petroglyph
 
-![Title2](https://github.com/user-attachments/assets/6fc141b8-8ce0-4194-b6f0-1cd30686d9e4)
+![Title2](https://github.com/user-attachments/assets/21e0f5e5-12b0-44bd-b346-8e10f3aa8fd5)
 ![Items3](https://github.com/user-attachments/assets/7748c6b6-6aed-4629-8b72-6afa0baa3975)
 
 Dark Urns are new decorative blocks created from Dark pieces and Deepslate. Dark Pieces are new archaeological items found in the new Deep Ruins, ruins found below layer 0.
 
 By right clicking on a Glow ink sac they glow! By right clicking on them again you can remove the glow.
 
-![15](https://github.com/user-attachments/assets/ed97ac06-fb6d-41d8-aa05-0bc6322ed6f4)
+![15](https://github.com/user-attachments/assets/d0839168-89e1-4a81-918c-1cfa23c79475)
 
 * ### There are 5 Dark Urns:
 * Content
