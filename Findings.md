@@ -6,8 +6,6 @@ Ancient old objects deteriorated by time. New items that will be found brushing 
 
 When placed on an Archeology table with a Brush, they will give you different items in many quantities, to make it easier to obtain these.
 
-There are 9 Remains:
-
 ### Found in trail ruins, rock ruins, desert ruins and underground ruins:
 * Old Bandage: 3 Paper
 * Rotten manuscript: 2 Book
@@ -18,10 +16,10 @@ There are 9 Remains:
 * Ceramic scrap: 2 bricks
 * Rock scraps: 2 flint
 
-![19](https://github.com/user-attachments/assets/1fd447e3-a72e-4cd7-8a1c-4f73c60406ea)
-
 ### Found in warm and cold ocean ruins:
 * Weathered trident: 1 Trident with 20 uses left
+
+![19](https://github.com/user-attachments/assets/868bcab9-81eb-487d-a577-805e58869cc9)
 
 ![Title1](https://github.com/user-attachments/assets/638cfc89-a67d-4b17-b542-15ed4bfff529)
 ![Items2](https://github.com/user-attachments/assets/1ffb1a2c-ab4d-4e0d-8f3f-7d33b6511d57)
