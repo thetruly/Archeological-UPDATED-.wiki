@@ -1,5 +1,5 @@
 
-![Wiki4](https://github.com/user-attachments/assets/e6ec3782-1b40-4c8e-ab23-4efb63a6f611)
+![Wiki4](https://github.com/user-attachments/assets/8c8202a6-0387-42fd-b60c-497cc61f5586)
 ![Items5](https://github.com/user-attachments/assets/82d25922-96ad-4e29-bd40-ca46b2056a78)
 
 Ancient old objects deteriorated by time. New items that will be found brushing on gravel and suspicious sand. They are worn objects that offer a little more dynamism to your explorations through archaeological sites.
@@ -23,7 +23,7 @@ There are 9 Remains:
 ### Found in warm and cold ocean ruins:
 * Weathered trident: 1 Trident with 20 uses left
 
-![Wiki1](https://github.com/user-attachments/assets/100dedd1-5ae9-4e4c-bb32-3f9e259b2474)
+![Wiki1](https://github.com/user-attachments/assets/e3a58a21-369e-436d-a1a9-67b8b67130a4)
 ![Items2](https://github.com/user-attachments/assets/dac2d304-e8b3-40ae-84ed-3e3491d5897b)
 
 Statues are new decorative blocks that can be created with 8 Mud Bricks and Statue Fragments, items which are frequently found in suspicious sand and gravel (only not found in ocean and underground ruins).
@@ -31,15 +31,13 @@ Statues are new decorative blocks that can be created with 8 Mud Bricks and Stat
 ![18](https://github.com/user-attachments/assets/6c544576-a4bb-4f74-a897-b07d5c0ea5a9)
 
 ### Each statue has a different face, it's just to decorate for now. For now there are 5 Statues:
-* Healthy statue
-* Calm statue
-* Tough statue
 * Brute statue
+* Calm statue
 * Curious statue
-* Petroglyphs
-* Items4
+* Healthy statue
+* Tough statue
 
-![Title3](https://github.com/user-attachments/assets/d8111739-9498-414e-8763-39fc0aa5de7d)
+![Wiki3](https://github.com/user-attachments/assets/d6aec943-b637-4001-a4a1-b0dd49dd40b0)
 ![Items4](https://github.com/user-attachments/assets/5fd1b4d5-d88c-4a77-9089-f3b97dee1e00)
 
 In the new underground ruins, you can find the Petroglyphs, ancient paintings from the past painted by primitive civilizations, which when put together with stone, form Petroglyphs stone blocks with different designs.
@@ -70,8 +68,8 @@ By right clicking on a Glow ink sac they glow! By right clicking on them again y
 ![15](https://github.com/user-attachments/assets/ed97ac06-fb6d-41d8-aa05-0bc6322ed6f4)
 
 * ### There are 5 Dark Urns:
-* Fearless
-* Fear
-* Surprise
-* Grumpy
 * Content
+* Fear
+* Fearless
+* Grumpy
+* Surprise
