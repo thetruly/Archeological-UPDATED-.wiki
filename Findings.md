@@ -1,5 +1,6 @@
 
-![A4](https://github.com/user-attachments/assets/80bfb33f-d7b3-4bec-bd63-4fd488cce413)
+![Wiki4](https://github.com/user-attachments/assets/b82f71c6-7ea5-4bed-adda-058ce918c100)
+![19](https://github.com/user-attachments/assets/ce4f7973-67db-4fcb-ba14-d3cf23c81d52)
 ![Items5](https://github.com/user-attachments/assets/82d25922-96ad-4e29-bd40-ca46b2056a78)
 
 Ancient old objects deteriorated by time. New items that will be found brushing on gravel and suspicious sand. They are worn objects that offer a little more dynamism to your explorations through archaeological sites.
@@ -20,8 +21,8 @@ When placed on an Archeology table with a Brush, they will give you different it
 * Weathered trident: 1 Trident with 20 uses left
 
 
-
-![A1](https://github.com/user-attachments/assets/16c6c52a-a08b-4c05-a3f9-9ca92be02ae7)
+![Wiki1](https://github.com/user-attachments/assets/b0ced319-6da5-49a1-ac94-8ae9ea267bb2)
+![21](https://github.com/user-attachments/assets/45dc0e47-d16c-4fa4-ab4a-108bd0fe6027)
 ![Items2](https://github.com/user-attachments/assets/1ffb1a2c-ab4d-4e0d-8f3f-7d33b6511d57)
 
 Statues are new decorative blocks that can be created with 8 Mud Bricks and Statue Fragments, items which are frequently found in suspicious sand and gravel (only not found in ocean and underground ruins).
