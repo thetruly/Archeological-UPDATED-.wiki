@@ -1,4 +1,3 @@
-### Archeology Table
 ## What is it?
 New work table oriented to archaeology, works with the new mod items and seeks to have a mechanic similar to the existing work tables in vanilla.
 
