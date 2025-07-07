@@ -1,6 +1,5 @@
 
-![Wiki4](https://github.com/user-attachments/assets/2386d367-fb29-4d7d-a6e7-0e7e2ec9592b)
-![19](https://github.com/user-attachments/assets/868bcab9-81eb-487d-a577-805e58869cc9)
+![A4](https://github.com/user-attachments/assets/80bfb33f-d7b3-4bec-bd63-4fd488cce413)
 ![Items5](https://github.com/user-attachments/assets/82d25922-96ad-4e29-bd40-ca46b2056a78)
 
 Ancient old objects deteriorated by time. New items that will be found brushing on gravel and suspicious sand. They are worn objects that offer a little more dynamism to your explorations through archaeological sites.
@@ -22,8 +21,7 @@ When placed on an Archeology table with a Brush, they will give you different it
 
 
 
-![Wiki1](https://github.com/user-attachments/assets/1a96cfc3-9778-41a5-8730-4ecb14a26985)
-![18](https://github.com/user-attachments/assets/a8e595c1-64eb-408a-a147-9389a3b88d5d)
+![A1](https://github.com/user-attachments/assets/16c6c52a-a08b-4c05-a3f9-9ca92be02ae7)
 ![Items2](https://github.com/user-attachments/assets/1ffb1a2c-ab4d-4e0d-8f3f-7d33b6511d57)
 
 Statues are new decorative blocks that can be created with 8 Mud Bricks and Statue Fragments, items which are frequently found in suspicious sand and gravel (only not found in ocean and underground ruins).
