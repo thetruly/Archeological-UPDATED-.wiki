@@ -1,5 +1,5 @@
 
-![Title4](https://github.com/user-attachments/assets/902fe7ba-bfba-4a82-bf3f-5a589a7ddb47)
+![Wiki4](https://github.com/user-attachments/assets/2386d367-fb29-4d7d-a6e7-0e7e2ec9592b)
 ![Items5](https://github.com/user-attachments/assets/82d25922-96ad-4e29-bd40-ca46b2056a78)
 
 Ancient old objects deteriorated by time. New items that will be found brushing on gravel and suspicious sand. They are worn objects that offer a little more dynamism to your explorations through archaeological sites.
@@ -21,7 +21,7 @@ When placed on an Archeology table with a Brush, they will give you different it
 
 ![19](https://github.com/user-attachments/assets/868bcab9-81eb-487d-a577-805e58869cc9)
 
-![Title1](https://github.com/user-attachments/assets/638cfc89-a67d-4b17-b542-15ed4bfff529)
+![Wiki1](https://github.com/user-attachments/assets/1a96cfc3-9778-41a5-8730-4ecb14a26985)
 ![Items2](https://github.com/user-attachments/assets/1ffb1a2c-ab4d-4e0d-8f3f-7d33b6511d57)
 
 Statues are new decorative blocks that can be created with 8 Mud Bricks and Statue Fragments, items which are frequently found in suspicious sand and gravel (only not found in ocean and underground ruins).
@@ -35,7 +35,7 @@ Statues are new decorative blocks that can be created with 8 Mud Bricks and Stat
 
 ![18](https://github.com/user-attachments/assets/a8e595c1-64eb-408a-a147-9389a3b88d5d)
 
-![Title3](https://github.com/user-attachments/assets/3c8018d4-19b4-474d-aea5-2673f932888e)
+![Wiki3](https://github.com/user-attachments/assets/38ef520d-c3a2-43a3-adb5-aeb0265f0841)
 ![Items4](https://github.com/user-attachments/assets/4e245690-bf8e-42d3-95b6-153ff0355d2b)
 
 In the new underground ruins, you can find the Petroglyphs, ancient paintings from the past painted by primitive civilizations, which when put together with stone, form Petroglyphs stone blocks with different designs.
@@ -56,7 +56,7 @@ In the new underground ruins, you can find the Petroglyphs, ancient paintings fr
 
 ![17](https://github.com/user-attachments/assets/f9dde230-b659-4edc-8b83-1e1a334247bc)
 
-![Title2](https://github.com/user-attachments/assets/21e0f5e5-12b0-44bd-b346-8e10f3aa8fd5)
+![Wiki2](https://github.com/user-attachments/assets/facb39db-b161-4556-9e61-9ddfae160dd7)
 ![Items3](https://github.com/user-attachments/assets/d7000690-c27f-4d97-9987-da75b14e0617)
 
 Dark Urns are new decorative blocks created from Dark pieces and Deepslate. Dark Pieces are new archaeological items found in the new Deep Ruins, ruins found below layer 0.
