@@ -21,6 +21,7 @@ When placed on an Archeology table with a Brush, they will give you different it
 
 ![19](https://github.com/user-attachments/assets/868bcab9-81eb-487d-a577-805e58869cc9)
 
+
 ![Wiki1](https://github.com/user-attachments/assets/1a96cfc3-9778-41a5-8730-4ecb14a26985)
 ![Items2](https://github.com/user-attachments/assets/1ffb1a2c-ab4d-4e0d-8f3f-7d33b6511d57)
 
@@ -34,6 +35,7 @@ Statues are new decorative blocks that can be created with 8 Mud Bricks and Stat
 * Tough statue
 
 ![18](https://github.com/user-attachments/assets/a8e595c1-64eb-408a-a147-9389a3b88d5d)
+
 
 ![Wiki3](https://github.com/user-attachments/assets/38ef520d-c3a2-43a3-adb5-aeb0265f0841)
 ![Items4](https://github.com/user-attachments/assets/4e245690-bf8e-42d3-95b6-153ff0355d2b)
@@ -55,6 +57,7 @@ In the new underground ruins, you can find the Petroglyphs, ancient paintings fr
 * Eye Petroglyph
 
 ![17](https://github.com/user-attachments/assets/f9dde230-b659-4edc-8b83-1e1a334247bc)
+
 
 ![Wiki2](https://github.com/user-attachments/assets/facb39db-b161-4556-9e61-9ddfae160dd7)
 ![Items3](https://github.com/user-attachments/assets/d7000690-c27f-4d97-9987-da75b14e0617)
