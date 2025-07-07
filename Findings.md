@@ -1,6 +1,7 @@
 
 ![Wiki4](https://github.com/user-attachments/assets/2386d367-fb29-4d7d-a6e7-0e7e2ec9592b)
 ![19](https://github.com/user-attachments/assets/868bcab9-81eb-487d-a577-805e58869cc9)
+![Items5](https://github.com/user-attachments/assets/82d25922-96ad-4e29-bd40-ca46b2056a78)
 
 Ancient old objects deteriorated by time. New items that will be found brushing on gravel and suspicious sand. They are worn objects that offer a little more dynamism to your explorations through archaeological sites.
 
@@ -19,7 +20,6 @@ When placed on an Archeology table with a Brush, they will give you different it
 ### Found in warm and cold ocean ruins:
 * Weathered trident: 1 Trident with 20 uses left
 
-![Items5](https://github.com/user-attachments/assets/82d25922-96ad-4e29-bd40-ca46b2056a78)
 
 
 ![Wiki1](https://github.com/user-attachments/assets/1a96cfc3-9778-41a5-8730-4ecb14a26985)
