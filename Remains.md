@@ -1,4 +1,4 @@
-## Description
+## About
 Ancient old objects deteriorated by time. New items that will be found brushing on gravel and suspicious sand. They are worn objects that offer a little more dynamism to your explorations through archaeological sites. When placed on an Archeology table with a Brush, they will give you different items in many quantities, to make it easier to obtain these.
 
 ## Locations
