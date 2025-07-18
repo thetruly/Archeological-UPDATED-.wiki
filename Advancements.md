@@ -1,7 +1,8 @@
-## Remains of the past...
-This achievement is obtained when you find your first Remain.
+|Remains of the past...|
+|-------------------------------------------------------------------------------------------------------------------------------|
+|This achievement is obtained when you find your first Remain.|
+|<img width="512" height="512" alt="1" src="https://github.com/user-attachments/assets/3622f703-51c8-48b5-9189-65c8edc0bd0a" />|
 
-![5](https://github.com/user-attachments/assets/ba4b31b5-2b71-4196-a47b-6725da208687)
 
 ## The archaeologist 's dream!!!
 This achievement is obtained when you use the Archeology table for the first time.
