@@ -1,6 +1,3 @@
-
-![Wiki5](https://github.com/user-attachments/assets/d8e32b20-614b-4fa5-b891-90c6d0dba9a3)
-
 There are new ruins throughout the world, which add more content to the past and lore of the game. Most with small, medium or large variations, each appearing more frequently than the other. These are:
 
 The loot tables of these ruins depend on the biome in which they are located (or if they are underground), there are: Temperate, Cold, Warm, Underground and Deep.
