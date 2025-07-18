@@ -5,7 +5,7 @@
 Statues are new decorative blocks that can be created with 8 Mud Bricks and Statue Fragments, items which are frequently found in suspicious sand and gravel, only not found in ocean and underground ruins. Each statue has a different face.
 
 | Name | Item / Fragment | Block / Statue|
-|------|-------------|-------------|
+|------|:-------------:|:-------------:|
 |Brute|<img width="100" height="100" alt="brute_statue_fragment" src="https://github.com/user-attachments/assets/741830b7-3202-41dc-ac57-4c809734fe4d" />|<img width="66" height="100" alt="brute_statue_model" src="https://github.com/user-attachments/assets/8666a210-be4b-4e6d-87fa-aed2d74d3fbe" />|
 |Calm|<img width="100" height="100" alt="calm_statue_fragment" src="https://github.com/user-attachments/assets/401d884f-d663-445f-99c1-0c3b965ac8d2" />|<img width="66" height="100" alt="calm_statue_model" src="https://github.com/user-attachments/assets/c881d567-a275-454b-abb9-74d38ff30ff5" />|
 |Curious|<img width="100" height="100" alt="curious_statue_fragment" src="https://github.com/user-attachments/assets/87ec5f8f-2c5b-4e50-8bbb-9c79aae53733" />|<img width="66" height="100" alt="curious_statue_model" src="https://github.com/user-attachments/assets/155f1eac-7bc6-4285-b942-11337612a2ba" />|
