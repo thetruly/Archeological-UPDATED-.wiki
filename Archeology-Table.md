@@ -1,4 +1,4 @@
-|<img width="846" height="484" alt="20" src="https://github.com/user-attachments/assets/68b2280b-9323-4b6b-9e87-85d63015d7a9" />|
+|<img width="816" height="454" alt="20" src="https://github.com/user-attachments/assets/125fe9aa-4588-464a-82e8-2eaee34bb4bd" />|
 |-------------------------------------------------------------------------------------------------------------------------------|
 
 ## What is it?
