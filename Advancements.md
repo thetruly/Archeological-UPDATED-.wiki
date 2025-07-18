@@ -1,6 +1,6 @@
 | Name | Description | Requirements |
 |------|-------------|-------------|
-|Remains of the past...|This achievement is obtained when you find your first Remain.|A|
-|The archaeologist 's dream!!!|This achievement is obtained when you use the Archeology table for the first time.|A|
-|Artist in antiquity|This achievement is obtained when you find your first Petroglyph.|A|
-|Profound discoveries...|This achievement is obtained when you find your first Dark piece.|A" />|
+|Remains of the past...|Finding your first Remain|Having a [Remain](https://github.com/Trulysmods/Archeological-UPDATED-/wiki/Remains) in your inventory for the first time|
+|The archaeologist 's dream!!!|Using the Archeology Table for the first time|Opening the [Archeology Table](https://github.com/Trulysmods/Archeological-UPDATED-/wiki/Archeology-Table) GUI for the first time|
+|Artist in antiquity|Finding your first Petroglyph|Having a [Petroglyph](https://github.com/Trulysmods/Archeological-UPDATED-/wiki/Petroglyphs) in your inventory for the first time.|
+|Profound discoveries...|Finding your first Dark piece|Having a [Dark Piece](https://github.com/Trulysmods/Archeological-UPDATED-/wiki/Dark-Urns) in your inventory for the first time.|
