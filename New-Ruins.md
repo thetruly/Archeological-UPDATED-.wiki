@@ -10,6 +10,8 @@ The loot tables of these ruins depend on the biome in which they are located (or
 |Name|Generation|Loot Table Type|Structure|
 |Name|Generation|Loot Table Type|Structure|
 |Name|Generation|Loot Table Type|Structure|
+|Name|Generation|Loot Table Type|Structure|
+|Name|Generation|Loot Table Type|Structure|
 
 ## Rock ruins:
 Small, medium and large variations. Generates in Savanna Plateau, Plains, Sunflower Plains and Windswept Hills.
