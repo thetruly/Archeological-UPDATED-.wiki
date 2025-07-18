@@ -10,3 +10,10 @@ Statues are new decorative blocks that can be created with 8 Mud Bricks and Stat
 * Curious statue
 * Healthy statue
 * Tough statue
+
+| Name | Item / Fragment | Block / Statue|
+|------|-------------|-------------|
+|Brute|<img width="100" height="100" alt="brute_statue_fragment" src="https://github.com/user-attachments/assets/741830b7-3202-41dc-ac57-4c809734fe4d" />|A|
+|A|A|A|
+|A|A|A|
+|A|A|A|
