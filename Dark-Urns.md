@@ -4,13 +4,6 @@
 ## About
 Dark Urns are new decorative blocks created from Dark pieces and Deepslate. Dark Pieces are new archaeological items found in the new Deep Ruins, ruins found below layer 0. By right clicking on a Glow ink sac they glow! By right clicking on them again you can remove the glow.
 
-* ### There are 5 Dark Urns:
-* Content
-* Fear
-* Fearless
-* Grumpy
-* Surprise
-
 | Name | Item / Dark Piece| Block / Dark Urn|
 |------|-------------|-------------|
 |Content|<img width="100" height="100" alt="content_dark_piece" src="https://github.com/user-attachments/assets/4dbc7178-6e35-4a2e-8cab-a88118ca1c24" />|<img width="78" height="100" alt="content_dark_urn" src="https://github.com/user-attachments/assets/380aadec-3cf9-44c6-8b60-71363f802822" />|
