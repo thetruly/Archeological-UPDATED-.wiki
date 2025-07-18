@@ -1,3 +1,4 @@
+# Loot Tables
 Vanilla archeology loot tables contain certain items with little use, which really feel like they just fill up the inventory more without purpose. The mod adds some small changes to the loot tables of the suspicious blocks, to improve and enrich the archaeology experience. These tweaks are:
 
 | Structure | Loot Table | Changes |
