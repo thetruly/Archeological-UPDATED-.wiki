@@ -1,4 +1,4 @@
-|<img width="2548" height="1439" alt="21" src="https://github.com/user-attachments/assets/12318c88-b79d-4c13-9b33-9b7a06f6b43e" />|
+|<img width="832" height="468" alt="21" src="https://github.com/user-attachments/assets/12318c88-b79d-4c13-9b33-9b7a06f6b43e" />|
 |-------------------------------------------------------------------------------------------------------------------------------|
 
 ## About
