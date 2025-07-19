@@ -6,7 +6,7 @@ In an [Archeology Table](https://github.com/Trulysmods/Archeological-UPDATED-/wi
 
 | Item | Crafting |
 |:-:|:-:|
-|<img width="50" height="50" alt="pottery_sherd_template" src="https://github.com/user-attachments/assets/c5a62e13-69e6-4026-b37c-0c28a00ec208" />|<img width="100" height="100" alt="table_6" src="https://github.com/user-attachments/assets/00362bd7-8d22-46c6-a0e3-5be1e3768d9b" />|
+|<img width="100" height="100" alt="pottery_sherd_template" src="https://github.com/user-attachments/assets/c5a62e13-69e6-4026-b37c-0c28a00ec208" />|<img width="100" height="100" alt="table_6" src="https://github.com/user-attachments/assets/00362bd7-8d22-46c6-a0e3-5be1e3768d9b" />|
 
 ### Stone Template
 In an [Archeology Table](https://github.com/Trulysmods/Archeological-UPDATED-/wiki/Archeology-Table), placed in `slot 1` (second slot), it duplicates the Petroglyph placed in `slot 0` (first slot).
