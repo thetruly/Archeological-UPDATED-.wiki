@@ -2,14 +2,20 @@ There are new ruins throughout the world, which add more content to the past and
 
 The loot tables of these ruins depend on the biome in which they are located (or if they are underground), there are: Temperate, Cold, Warm, Underground and Deep.
 
+## Rock Ruins
 
-|Name|Generation|Loot Table Type|Structure|
-|-|-|-|-|
-|Rock ruins|Savanna Plateau, Plains, Sunflower Plains and Windswept Hills|Temperate|<img width="287" height="161" alt="13" src="https://github.com/user-attachments/assets/b09af3ff-a9f2-49fa-b4f9-16c5dd488854" />|
-|Desert ruins|Desert|Warm|Structure|
-|Ruined camp|All forests|Temperate|Structure|
-|Ruined hut|Mangrove swamp and Swamp|Temperate|Structure|
-|Wasteland ruins|All badlands|Warm|Structure|
-|Frozen ruins|Snowy plains and Snowy taiga|Cold|Structure|
-|Underground ruins|All biome caves above layer 0|Underground|Structure|
-|Deep ruins|All biome caves below layer 0|Deep|Structure|
+|Generation|Loot Table|
+|-|-|
+|Savanna Plateau, Plains, Sunflower Plains and Windswept Hills|Temperate|
+<img width="624" height="353" alt="13" src="https://github.com/user-attachments/assets/812a0730-6b6e-4942-b58f-0761494c91bc" />
+
+|Name|Generation|Loot Table|
+|-|-|-|
+|Rock ruins|Savanna Plateau, Plains, Sunflower Plains and Windswept Hills|Temperate|
+|Desert ruins|Desert|Warm|
+|Ruined camp|All forests|Temperate|
+|Ruined hut|Mangrove swamp and Swamp|Temperate|
+|Wasteland ruins|All badlands|Warm|
+|Frozen ruins|Snowy plains and Snowy taiga|Cold|
+|Underground ruins|All biome caves above layer 0|Underground|
+|Deep ruins|All biome caves below layer 0|Deep|
