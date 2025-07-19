@@ -17,7 +17,7 @@ The loot tables of these ruins depend on the biome in which they are located (or
 |-|-|
 |Desert|Warm|
 
-|<img width="535.2" height="302.4" alt="13" src="https://github.com/user-attachments/assets/812a0730-6b6e-4942-b58f-0761494c91bc" />|
+|<img width="535.2" height="302.4" alt="11" src="https://github.com/user-attachments/assets/1f916593-f4b7-4e11-952a-08ea8d1fe77c" />|
 |:-------------------------------------------------------------------------------------------------------------------------------:|
 
 ## Ruined Camp
@@ -26,7 +26,7 @@ The loot tables of these ruins depend on the biome in which they are located (or
 |-|-|
 |All forests|Temperate|
 
-|<img width="535.2" height="302.4" alt="13" src="https://github.com/user-attachments/assets/812a0730-6b6e-4942-b58f-0761494c91bc" />|
+|<img width="535.2" height="302.4" alt="14" src="https://github.com/user-attachments/assets/ba094048-640b-40a3-934a-d3bfbcccf39e" />|
 |:-------------------------------------------------------------------------------------------------------------------------------:|
 
 ## Ruined Hut
@@ -35,7 +35,7 @@ The loot tables of these ruins depend on the biome in which they are located (or
 |-|-|
 |Mangrove swamp and Swamp|Temperate|
 
-|<img width="535.2" height="302.4" alt="13" src="https://github.com/user-attachments/assets/812a0730-6b6e-4942-b58f-0761494c91bc" />|
+|<img width="535.2" height="302.4" alt="15" src="https://github.com/user-attachments/assets/6facb957-9e34-439d-be70-2dcad644fa20" />|
 |:-------------------------------------------------------------------------------------------------------------------------------:|
 
 ## Wasteland Ruins
@@ -44,7 +44,7 @@ The loot tables of these ruins depend on the biome in which they are located (or
 |-|-|
 |All badlands|Warm|
 
-|<img width="535.2" height="302.4" alt="13" src="https://github.com/user-attachments/assets/812a0730-6b6e-4942-b58f-0761494c91bc" />|
+|<img width="535.2" height="302.4" alt="8" src="https://github.com/user-attachments/assets/28aeaea0-2e48-4d8c-989a-fb980590a26a" />|
 |:-------------------------------------------------------------------------------------------------------------------------------:|
 
 ## Frozen Ruins
@@ -53,7 +53,7 @@ The loot tables of these ruins depend on the biome in which they are located (or
 |-|-|
 |Snowy plains and Snowy taiga|Cold|
 
-|<img width="535.2" height="302.4" alt="13" src="https://github.com/user-attachments/assets/812a0730-6b6e-4942-b58f-0761494c91bc" />|
+|<img width="535.2" height="302.4" alt="12" src="https://github.com/user-attachments/assets/36ea086a-6edd-4277-8690-3fa8611f5d0d" />|
 |:-------------------------------------------------------------------------------------------------------------------------------:|
 
 ## Underground Ruins
@@ -62,7 +62,7 @@ The loot tables of these ruins depend on the biome in which they are located (or
 |-|-|
 |All biome caves above layer 0|Underground|
 
-|<img width="535.2" height="302.4" alt="13" src="https://github.com/user-attachments/assets/812a0730-6b6e-4942-b58f-0761494c91bc" />|
+|<img width="535.2" height="302.4" alt="10" src="https://github.com/user-attachments/assets/039c0b4c-f6ec-4228-8224-2a0d3b190d17" />|
 |:-------------------------------------------------------------------------------------------------------------------------------:|
 
 ## Deep Ruins
@@ -71,5 +71,5 @@ The loot tables of these ruins depend on the biome in which they are located (or
 |-|-|
 |All biome caves below layer 0|Deep|
 
-|<img width="535.2" height="302.4" alt="13" src="https://github.com/user-attachments/assets/812a0730-6b6e-4942-b58f-0761494c91bc" />|
+|<img width="535.2" height="302.4" alt="9" src="https://github.com/user-attachments/assets/b902e338-905d-4086-ab54-45a918aa29e4" />|
 |:-------------------------------------------------------------------------------------------------------------------------------:|
