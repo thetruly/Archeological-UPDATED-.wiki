@@ -13,15 +13,13 @@ Get items in different quantities from the [Remains](https://github.com/Trulysmo
 
 Duplicate Pottery Sherds with a **Pottery Template**
 
-<img width="665.6" height="325.6" alt="table_4" src="https://github.com/user-attachments/assets/cbb7b307-778e-4462-8567-4f2894dac654" />
+<img width="665.6" height="325.6" alt="table_4" src="https://github.com/user-attachments/assets/5fc28dbf-a119-4ce4-a63e-f0a3ce9d80fd" />
 
 Duplicate [Petroglyphs](https://github.com/Trulysmods/Archeological-UPDATED-/wiki/Petroglyphs) with a **Stone Template**
 
-<img width="665.6" height="325.6" alt="table_3" src="https://github.com/user-attachments/assets/232b5ef5-665e-40b3-91b2-1593f1067f27" />
+<img width="665.6" height="325.6" alt="table_3" src="https://github.com/user-attachments/assets/52a5380c-262c-43b0-9068-32e827f43e19" />
 
 Duplicate [Dark Pieces](https://github.com/Trulysmods/Archeological-UPDATED-/wiki/Dark-Urns) with a **Deepslate Template**
 
-<img width="665.6" height="325.6" alt="table_2" src="https://github.com/user-attachments/assets/d8c7920e-e725-427a-846c-4f8940cea3c2" />
-
-
+<img width="665.6" height="325.6" alt="table_2" src="https://github.com/user-attachments/assets/056abfe4-c8e4-41c5-a3c5-3cad1af25830" />
 
