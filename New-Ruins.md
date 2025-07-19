@@ -5,7 +5,7 @@ The loot tables of these ruins depend on the biome in which they are located (or
 
 |Name|Generation|Loot Table Type|Structure|
 |-|-|-|-|
-|Rock ruins|Savanna Plateau, Plains, Sunflower Plains and Windswept Hills|Temperate|Structure|
+|Rock ruins|Savanna Plateau, Plains, Sunflower Plains and Windswept Hills|Temperate|<img width="287" height="161" alt="13" src="https://github.com/user-attachments/assets/b09af3ff-a9f2-49fa-b4f9-16c5dd488854" />|
 |Desert ruins|Desert|Warm|Structure|
 |Ruined camp|All forests|Temperate|Structure|
 |Ruined hut|Mangrove swamp and Swamp|Temperate|Structure|
