@@ -1,5 +1,4 @@
-|<img width="832" height="468" alt="4" src="https://github.com/user-attachments/assets/813e4318-668b-405d-989d-ff2ee506d9ae" />|
-|-------------------------------------------------------------------------------------------------------------------------------|
+<img width="832" height="468" alt="4" src="https://github.com/user-attachments/assets/813e4318-668b-405d-989d-ff2ee506d9ae" />
 
 ## What is it?
 New work table oriented to archaeology, works with the new mod items and seeks to have a mechanic similar to the existing work tables in vanilla.
