@@ -15,7 +15,7 @@ The loot tables of these ruins depend on the biome in which they are located (or
 
 |Generation|Loot Table|Variants|
 |-|-|-|
-|Desert|Warm|
+|Desert|Warm|Small, Medium and Large|
 
 |<img width="535.2" height="302.4" alt="11" src="https://github.com/user-attachments/assets/1f916593-f4b7-4e11-952a-08ea8d1fe77c" />|
 |:-------------------------------------------------------------------------------------------------------------------------------:|
