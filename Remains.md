@@ -11,7 +11,7 @@ When placed on an Archeology table in `slot 0` with a Brush in `slot 1`, they wi
 |------|-------------|-------------|:-------------:|
 |Old Bandage|3 Paper|Trail ruins, Rock ruins, Desert ruins and Underground ruins|<img width="70" height="70" alt="old_bandages" src="https://github.com/user-attachments/assets/c45c6f4c-791b-4a2c-8600-d0c261e9efbd" />|
 |Rotten manuscript|2 Book|Trail ruins, Rock ruins, Desert ruins and Underground ruins|<img width="70" height="70" alt="rotten_manuscript" src="https://github.com/user-attachments/assets/088f9f98-811a-4389-8ce5-a30efe56afce" />|
-|Torn leather|3 Leather|Trail ruins, Rock ruins, Desert ruins and Underground ruins|<img width="70" height="70" alt="torn_leather" src="https://github.com/user-attachments/assets/3a7c1b84-1356-4d13-b428-b0727bc267d2" />|
+|Torn leather|3 Leather|Trail ruins, Rock ruins, Desert ruins and Underground ruins|<img width="70" height="70" alt="torn_leather" src="https://github.com/user-attachments/assets/e22abf05-fbdb-4bbf-87cc-a74aa78598db" />|
 |Worn fossils|4 Bone|Trail ruins, Rock ruins, Desert ruins and Underground ruins|<img width="70" height="70" alt="worn_fossils" src="https://github.com/user-attachments/assets/f749d308-da39-4072-af41-9e07829d3a6f" />|
 |Lost quiver|7 Arrow|Trail ruins, Rock ruins, Desert ruins and Underground ruins|<img width="70" height="70" alt="lost_quiver" src="https://github.com/user-attachments/assets/52dbef81-7b82-4b1c-b080-fe6169ce73bf" />|
 |Rusty fabric|3 White wool|Trail ruins, Rock ruins, Desert ruins and Underground ruins|<img width="70" height="70" alt="rusty_fabric" src="https://github.com/user-attachments/assets/b4b4bf54-6107-4553-a988-d9519bf6b4d2" />|
