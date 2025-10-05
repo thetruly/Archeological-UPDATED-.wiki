@@ -1,4 +1,4 @@
-|<img width="832" height="468" alt="19" src="https://github.com/user-attachments/assets/61b124c3-74f9-4e06-8a8f-e1bebbc29f28" />|
+|<img width="832" height="468" alt="19"  src="https://github.com/user-attachments/assets/eb570282-1fd4-43ee-8b9f-173d5353f20c" />|
 |-------------------------------------------------------------------------------------------------------------------------------|
 
 ## About
@@ -18,3 +18,12 @@ When placed on an Archeology table in `slot 0` with a Brush in `slot 1`, they wi
 |Ceramic scrap|2 Bricks|Trail ruins, Rock ruins, Desert ruins and Underground ruins|<img width="70" height="70" alt="ceramic_scrap" src="https://github.com/user-attachments/assets/d9f922fa-414e-4201-b06a-767740d54b06" />|
 |Rock scraps|2 Flint|Trail ruins, Rock ruins, Desert ruins and Underground ruins|<img width="70" height="70" alt="rock_scraps" src="https://github.com/user-attachments/assets/a7225e47-299a-41fb-94d3-47465c536c4d" />|
 Weathered trident|1 Trident (20 uses left)|Warm and Cold ocean ruins|<img width="70" height="70" alt="weathered_trident" src="https://github.com/user-attachments/assets/cce0ac39-e7b8-4ad9-8d5c-b6027edefed4" />|
+|Oxidized coin|1 Copper ingot|Underground/Deep ruins|Image|
+|Rusty coin|1 Iron ingot|Underground/Deep ruins|Image|
+|Golden coin|1 Gold ingot|Underground/Deep ruins|Image|
+|Diamond charm|1 Diamond |Underground/Deep ruins|Image|
+|Emerald ring|1 Emerald|Underground/Deep ruins|Image|
+|Amethyst amulet|1 Amethyst shard|Underground/Deep ruins|Image|
+|Rusty sword|1 Iron sword (126 uses left)|Underground/Deep ruins|Image|
+|Rusty sword|1 Iron sword (126 uses left)|Underground/Deep ruins|Image|
+|Rusty sword|1 Iron sword (126 uses left)|Underground/Deep ruins|Image|
