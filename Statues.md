@@ -1,8 +1,8 @@
-|<img width="832" height="468" alt="21" src="https://github.com/user-attachments/assets/12318c88-b79d-4c13-9b33-9b7a06f6b43e" />|
+|<img width="832" height="468" alt="21" src="https://github.com/user-attachments/assets/d1945cc4-0713-4c9a-96a8-e11bfbd5f578" />|
 |-------------------------------------------------------------------------------------------------------------------------------|
 
 ## About
-Statues are new decorative blocks that can be created with 8 Mud Bricks and Statue Fragments, items which are frequently found in suspicious sand and gravel, only not found in ocean and underground ruins. Each statue has a different face.
+Statues are new decorative blocks that can be created with 8 Mud Bricks and Statue Fragments, items which are frequently found in suspicious sand and gravel, only not found in Ocean and Underground ruins. Each statue has a different face.
 
 | Name | Item / Fragment | Block / Statue|
 |------|:-------------:|:-------------:|
