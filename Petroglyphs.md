@@ -15,5 +15,5 @@ In the new underground ruins, you can find the Petroglyphs, ancient paintings fr
 
 ## Colored Petroglyphs
 Petroglyphs can be dyed (like wool) with all the game colors.
-|<<img width="832" height="468" alt="20" src="https://github.com/user-attachments/assets/4231ccab-8132-4a65-a545-bc647d1e9655" />|
+|<<img width="624" height="351" alt="20" src="https://github.com/user-attachments/assets/4231ccab-8132-4a65-a545-bc647d1e9655" />|
 |-------------------------------------------------------------------------------------------------------------------------------|
