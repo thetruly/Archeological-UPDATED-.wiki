@@ -6,8 +6,6 @@ Runestones are new blocks crafted from Tuff and Runes, new items you will find i
 
 **Runestones** have 5 states, which change when you right-click on them with Lapis Lazuli, consuming the item and increasing the block's state by +1, adding more brightness consecutively until reaching its final state (5). In the final state, right-click the block to get the Runestone's effect, returning it to its initial state.
 
-Runestones are:.
-
 ### There are 8 Runestones:
 
 | Name | Item / Rune| Structure | Effect |
