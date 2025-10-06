@@ -6,9 +6,9 @@ The Ancient vault is an ancient version of the Vaults, more mysterious and worn 
 
 Open it by right-clicking twice with an Ancient key, which you can find in the Suspicious blocks of the ruins added by the mod.
 
-| Name | Item |
-|:----:|:----:|
-|Ancient key|<img width="100" height="100" alt="ancient_key" src="https://github.com/user-attachments/assets/7ee5d8ff-c903-45dd-b4bb-5ce70f3daf57" />|
+| Item |
+|:----:|
+|<img width="100" height="100" alt="ancient_key" src="https://github.com/user-attachments/assets/7ee5d8ff-c903-45dd-b4bb-5ce70f3daf57" />|
 
 |<img width="832" height="468" alt="20" src="https://github.com/user-attachments/assets/1d12fad3-a47a-49c1-a94a-2f622c941f29" />|
 |-------------------------------------------------------------------------------------------------------------------------------|
