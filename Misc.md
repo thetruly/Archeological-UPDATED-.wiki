@@ -23,3 +23,16 @@ In an [Archeology Table](https://github.com/Trulysmods/Archeological-UPDATED-/wi
 |<img width="100" height="100" alt="deepslate_template" src="https://github.com/user-attachments/assets/588f5dce-d109-4e4c-bd16-7fbd6d70b36e" />|<img width="100" height="100" alt="table_7" src="https://github.com/user-attachments/assets/411eb1ac-c50c-48bb-ab44-ba4af880c1a7" />|
 
 
+|<img width="832" height="468" alt="20" src="https://github.com/user-attachments/assets/d0d582bf-1b38-4c04-9baa-f28ec4c507c8" />|
+|-------------------------------------------------------------------------------------------------------------------------------|
+# Aged Bricks
+In the Suspicious blocks of both the mod ruins and the vanilla game ruins, you can find the Aged brick, an ancient item that you can use to create Aged bricks, perfect for decorating your buildings and giving them a rocky, ancient touch.
+
+| Item |
+|:----:|
+|<img width="100" height="100" alt="aged_brick" src="https://github.com/user-attachments/assets/facb9ae3-a8da-4645-a114-623dff855078" />|
+
+|<img width="832" height="468" alt="20" src="https://github.com/user-attachments/assets/882af292-c26e-4445-994d-6f0bef098d97" />|
+|-------------------------------------------------------------------------------------------------------------------------------|
+# Sniffer changes
+The Sniffer can now dig up gravel, sand, and red sand, and the Torchflower texture has a slightly altered texture.
