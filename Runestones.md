@@ -2,7 +2,7 @@
 |-------------------------------------------------------------------------------------------------------------------------------|
 
 ## About
-Runestones are new blocks crafted from Tuff and Runes, new items that you will find throughout the various ruins of the Overworld. Find Runes to form Runestones, and give them Lapis Lazuli to get different effects.
+Runestones are new blocks crafted from Tuff and Runes, new items you will find in Suspicious blocks in various ruins throughout the Overworld.. Find Runes to form Runestones, and give them Lapis Lazuli to get different effects.
 
 **Runestones** have 5 states, which change when you right-click on them with Lapis Lazuli, consuming the item and increasing the block's state by +1, adding more brightness consecutively until reaching its final state (5). In the final state, right-click the block to get the Runestone's effect, returning it to its initial state.
 
